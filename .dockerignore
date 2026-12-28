@@ -1,0 +1,6 @@
+myenv/
+data/
+notebooks/
+.git/
+__pycache__/
+.ipynb_checkpoints/

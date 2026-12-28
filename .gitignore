@@ -1,0 +1,24 @@
+# Virtual environment
+myenv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data (download from UCI instead)
+data/raw/
+data/processed/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+models/*.joblib
+!models/final_model.joblib
